@@ -12,4 +12,11 @@ For scientific examples, explain assumptions, keep sample data synthetic or prop
 
 Maintainers review changes before merging. Be kind, make feedback actionable and avoid unnecessary complexity. New contributors can start with documentation, small tests or issues labeled `good first issue` when available.
 
-By contributing code, you agree to license your contribution under the license of the target repository.
+### A good first contribution
+
+- Correct a confusing instruction or add a small, reproducible example.
+- Include the expected result and explain why it is correct.
+- Check the target project's README for installation and test commands.
+- Keep changes focused so a maintainer can review them independently.
+
+By contributing code, documentation or templates, you agree to license your contribution under the license of the target repository. Only submit material you have permission to share.
