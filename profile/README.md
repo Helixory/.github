@@ -14,8 +14,8 @@ We build approachable learning resources, open-source scientific software and re
 
 ## What we are building
 
-- **Academy:** guided foundations in Python, Linux, Git, data science, bioinformatics and ML.
-- **Tools:** practical open-source software for scientific workflows.
+- **[Academy](https://helixory.vercel.app/#courses):** guided foundations in Python, Linux, Git, data science, bioinformatics and ML.
+- **Tools:** practical open-source software for scientific workflows, including [`helixory-bio`](https://github.com/Helixory/helixory-bio) and its [practice notebooks](https://github.com/Helixory/helixory-bio/tree/main/notebooks).
 - **Research:** reproducible projects, transparent methods and honest evaluation.
 
 Our tools are intended for learning and research workflows, not clinical interpretation.

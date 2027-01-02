@@ -4,7 +4,7 @@ Everyone is welcome to improve documentation, examples, tests and scientific sof
 
 1. Read the project's README and check its open issues.
 2. If you are planning a substantial change, discuss the idea in an issue before implementing it.
-3. Fork the repository, create a small feature branch, and make a focused change.
+3. Fork the repository, create a small feature branch, and make a focused change. (Need a refresher? See [Helixory Academy: Git remotes & collaboration](https://helixory.vercel.app/#courses/git/remotes-collaboration).)
 4. Add or update tests and instructions when behavior changes. Run the project-specific checks.
 5. Open a pull request describing the problem, the change and how you verified it.
 
