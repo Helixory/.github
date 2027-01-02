@@ -10,7 +10,8 @@ We build approachable learning resources, open-source scientific software and re
 
 | Project | What it does |
 | --- | --- |
-| [Helixory Bio](https://github.com/Helixory/helixory-bio) | A lightweight Python toolkit for nucleotide sequence analysis and FASTA quality-control summaries. |
+| [Helixory Bio](https://github.com/Helixory/helixory-bio) | A lightweight Python toolkit for nucleotide sequence analysis, FASTA QC summaries, and foundational notebooks (01–04). |
+| [Bioinformatics Notebooks](https://github.com/Helixory/bioinformatics-notebooks) | Applied Jupyter notebooks (05–08) covering alignment, BLAST audits, GFF3/BED intervals, and honest ML with synthetic data. |
 
 ## What we are building
 
